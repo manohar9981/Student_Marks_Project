@@ -1,0 +1,4 @@
+Name,Math,Physics,Chemistry
+Rahul,80,75,90
+Priya,85,80,88
+Ankit,78,82,85

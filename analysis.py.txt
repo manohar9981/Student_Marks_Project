@@ -1,0 +1,11 @@
+import pandas as pd
+import matplotlib.pyplot as plt
+
+data = pd.read_csv('marks.csv')
+data['Average'] = data[['Math','Physics','Chemistry']].mean(axis=1)
+print(data)
+
+data.plot(x='Name', y='Average', kind='bar', color='skyblue')
+plt.title("Average Marks per Student")
+plt.ylabel("Average Marks")
+plt.show()
